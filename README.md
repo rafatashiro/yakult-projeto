@@ -25,6 +25,7 @@ etapa-2.html          Etapa 2 (Beer Game)
 etapa-3.html          Etapa 3 (KPIs e parâmetros de gestão)
 etapa-4.html          Etapa 4 (tendências, desafios e sustentabilidade)
 apresentacao.html     apresentação final (slides como imagens + PDF)
+fechamento.html       fechamento da disciplina (aprendizados e atribuições)
 assets/
   style.css           estilos de todo o site
   diagramas.js        fonte única dos diagramas (veja abaixo)

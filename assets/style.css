@@ -478,3 +478,9 @@ table.sint td, table.sint th { vertical-align: top; }
 .slides img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
 .slides figcaption { margin-top: 6px; font-size: 14px; color: var(--muted, #6b6259); }
 @media (min-width: 900px) { .slides { grid-template-columns: 1fr 1fr; } }
+
+/* menu com sete links: rolagem horizontal em telas estreitas */
+@media (max-width: 700px) {
+  .nav { max-width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .nav::-webkit-scrollbar { display: none; }
+}

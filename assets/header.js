@@ -74,3 +74,14 @@
   medirCabecalho();
   update();
 })();
+
+/* menu rolável em telas estreitas: mostra o link da página atual */
+(function () {
+  try {
+    var nav = document.querySelector('.nav');
+    var cur = nav && nav.querySelector('[aria-current="page"]');
+    if (nav && cur && nav.scrollWidth > nav.clientWidth) {
+      nav.scrollLeft = cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2;
+    }
+  } catch (e) {}
+})();
