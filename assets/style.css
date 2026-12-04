@@ -484,3 +484,15 @@ table.sint td, table.sint th { vertical-align: top; }
   .nav { max-width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .nav::-webkit-scrollbar { display: none; }
 }
+
+/* Fechamento: conceito de cada integrante */
+.atrib-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.atrib-head h3 { margin: 0; }
+.conceito { flex: none; display: inline-flex; align-items: center; gap: 8px; }
+.conceito-label { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.conceito-letra {
+  display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
+  background: var(--red); color: #fff; font-weight: 800; font-size: 21px; line-height: 1;
+}
+.conceito-just { margin: 10px 0 8px; padding: 8px 12px; border-radius: 10px; background: var(--red-soft); font-size: 15px; }
+@media print { .conceito-letra, .conceito-just { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
